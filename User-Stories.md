@@ -78,7 +78,6 @@
     * I can click on a COMMENT button on a Post it drops down a textarea
     * I can also click on a POST button which when I click adds the comment to the current post.
        
-### Delete Review
 ### Create Comment
 * As a logged in user I want to be able to delete a comment for a post.
   * When I'm on `/main-page` page 
