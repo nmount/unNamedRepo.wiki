@@ -1,10 +1,12 @@
 # API Documentation / Backend Routes
 
-## Posts
+## Tweets
 * ```POST /api/posts```
     * Creates a new post
-* ```GET /api/posts```
-    * Gets posts taking location into account
+* ```GET /api/post```
+    * Get a single post
+* ```GET /api/posts/:(location or friends)```
+    * Gets all posts for specific.. data set
 * ```DELETE /api/posts/:id```
     * Deletes a post
 * ```PUT /api/posts/:id```
@@ -19,3 +21,5 @@
     * Deletes a comment
 * ```PUT /api/comments/:id```
     * Edits a comment
+
+## Location
