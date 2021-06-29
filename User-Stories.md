@@ -50,7 +50,6 @@
 ### View Posts
 * As a recurring user I want to be able to view my posts and all posts.
   * When I'm on my `/main-page` page
-    * I can view all the posts made my everyone in my location.
   * When I'm on my `/${profile}` page
     * I can ONLY view my posts.
 
